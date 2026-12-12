@@ -42,6 +42,6 @@
     "oxlint-tsgolint": "^7.0.2009",
     "tailwindcss": "^4.0.1",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   }
 }
